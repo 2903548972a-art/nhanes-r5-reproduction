@@ -40,5 +40,7 @@ All ten temporal point increments/reductions above match reported rounding; the 
 - `audit/`: exploratory logistic models, target metric tables, independent prediction and bootstrap validation, full 30-configuration comparison.
 - `weighted/`: Rao–Wu survey bootstrap, linearization, calibration, decision curves, supplementary analyses.
 - `posthoc/`: reclassification, threshold classification and waist-to-height-ratio sensitivity analyses.
-
+- [F1b_vs_F1a.csv](F1b_vs_F1a.csv): Aggregate R5 reconstruction comparison of F1b (VAT) and F1a (body fat percentage). Development and validation rows report cohort sizes, events, delta AUC and Brier score reduction with bounds; these are not individual-level raw data.
 The newly generated artifacts are distinguished from the published analysis throughout; published manuscripts, personal contact details and raw participant-level files are not intended for sharing by this repository.
+
+- [F1b_vs_F1a.csv](F1b_vs_F1a.csv): aggregate direct comparison of F1b (visceral adipose tissue, VAT) versus F1a (body fat percentage, BF%) in the R5 reconstruction. The development and validation rows report cohort size, events, delta AUC and Brier score reduction with lower and
